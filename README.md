@@ -8,7 +8,7 @@ G_{-}(g,k) is the minimum N such that there is a g-Golomb ruler contained in [0,
 
 ## Examples
 
-For g=1, see OEIS A003022.
+For g=1, see OEIS A003022 (https://oeis.org/A003022).
 
 For g=2, the first several examples are:
 
