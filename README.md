@@ -2,7 +2,7 @@
 Code for computing g-Golomb Rulers, and related optimization problems
 
 ## Definitions
-A g-Golomb Ruler is a set of integers for which no positive integer is a difference in more than g distinct ways. If g=1, these are also called B_2-sets, B_2-sequences, Babcock sequences, and Sidon sets.
+A g-Golomb Ruler is a set of integers for which no positive integer is a difference in more than g distinct ways. Also called g-thin sets. If g=1, these are also called B_2-sets, B_2-sequences, Babcock sequences, and Sidon sets.
 
 G_{-}(g,k) is the minimum N such that there is a g-Golomb ruler contained in [0,N].
 
