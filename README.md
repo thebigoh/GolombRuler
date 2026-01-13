@@ -6,6 +6,16 @@ A g-Golomb Ruler is a set of integers for which no positive integer is a differe
 
 G_{-}(g,k) is the minimum N such that there is a g-Golomb ruler contained in [0,N].
 
+## Files
+
+This is Julia code, coded by Claude.ai in January 2026. I have checked the code and the output for reasonableness.
+
+| name               | use
+|--------------------|--------------------------------
+| g_minus_simple.jl  | simple algorithm to compute all minimal g-Golomb Rulers for fixed g,k
+| g_minus_fast.jl    | optimized parallelized algorithm to compute some minimal g-Golomb Rulers for fixed g,k
+| g_minus_cache.json | JSON format of all values computed so far. After including g_minus_fast.jl, run load_cache!() to load it.
+
 ## Examples
 
 For g=1, see OEIS A003022 (https://oeis.org/A003022) and Wikipedia (https://en.wikipedia.org/wiki/Golomb_ruler).
